@@ -1,0 +1,12 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Maven
+target/
+
+# Environment / local configuration
+.env
+
+# Local application configuration containing secrets
+application-local.properties
